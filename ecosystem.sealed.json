@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-elixir-distributed-services",
+  "iv": "MaQCkr-Ef-j03wPQ",
+  "authTag": "sgOU_pX7tchvo-BqQd3jMw",
+  "ciphertext": "3Ld8FGAT5C7TTV943VsVoTk4ViDdNZD1NazrQ8VWoOmB-kz1GiryWWgkMwJXoXlBDVb8jrPhzv8kbWVgCcvsg8xH15pM0bjfgYxhtnsAijwqPiYk9hGyON-mEoVrZbkMaffpu_gpWBcF9OoGWaSE8puJzU_LY7dDTfossUsUoia7tbByTBIGd1xqZDLRk6A_ys82R-nJdW6HfjciLwa_eK-FAOzlFSUj0aGi1_DofvK1VMKfcXWPzOCvytsShs9YRp1xGQe0PeBpvEYaiXaXantwR-lFt71YhgBElapA-e6OLiCQW_nBTJ_Tur90X1blWpRX2N0NK_iihrtoZ0kue8KNu5Gyo5DKFqCfUEyObtn8B6Ggbvy8-fHgDraY9U8Jm10Z93Om1bkONOiGP9WIEDziFt0aLKYTtE0WOuXKWLyWHQZd5SpIw4UOzutNfnGCziM3NBWfJt9EeSFDON1AHdBc6cN_b-VBwF_K7GKQdNZ6KGnb8LjIVPusKSGvq3gia3uSHC7lmgvt73szNBCEPQn28zfljPTCwdiTHChPPQq6CtK6sFhHfZOucNn1ihRoHZfOTdRq3sMs_RddR72ankHPa5MXlIlQLGAyaSMJfc_7YuXpDuWaK551g8FfKCqiEOPDMp0OrJCFY8kZvC8KFcm5T-fh9VsopFTEnw5OKJNWqjpaoErj_8zNDe_VAUpAm1qTUSU8K_-vNmGyaLGZwGv_csAbBBKpRtM3SJ4nObOlwxBO5rDSBru67X8GMvtGjPg_e11h-VKBiWd0067VE6VjFw",
+  "encryptedAt": "2026-12-11T06:48:12.791Z"
+}
